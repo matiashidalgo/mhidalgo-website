@@ -1,32 +1,8 @@
-#MAGENTO
-*.log
-.modgit/
-.modman/
-app/etc/local.xml
-/media/
-nbproject/
-.idea/
-/var/
-/downloader/
-
-# OS generated files #
-######################
-.DS_Store?
-ehthumbs.db
-Icon?
+# OS / editor files
+.DS_Store
 Thumbs.db
-*.DS_Store
-
-#SASS
-.sass-cache/
---compass
-
-# Composer
-htdocs/
-vendor/
-.idea
-.DS_store
-composer.phar
-n98-magerun.phar
-*.sublime-project
-*.sublime-workspace
+ehthumbs.db
+Descr.WD3
+.idea/
+.vscode/
+*.log

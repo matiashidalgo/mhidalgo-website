@@ -36,24 +36,6 @@ $(document).ready(function(){
             }, 800);
         });
     
-		/* End */
-		/* ---------------------------------------------------------------------- */
-		/*	Google Maps
-		/* ---------------------------------------------------------------------- */
-		/*var $map 				= $('#map'),
-			$tabContactClass 	= ('contacts');
-
-		$tabscontainer.bind('easytabs:after', function(evt,tab,panel) {
-			if ( tab.hasClass($tabContactClass) ) {
-				$map.gMap({
-					address: GLOBAL_VARS.address,
-					zoom: 16,
-					markers: [
-						{ 'address' : GLOBAL_VARS.address }
-					]
-				});
-			}
-		});*/
     });
 	
     
@@ -105,50 +87,9 @@ $(document).ready(function(){
     });
 
     
-    /* ---------------------------------------------------------------------- */
-    /*	Contact Form
-     /* ---------------------------------------------------------------------- */
-
-    // Needed variables
-    var $contactform 	= $('#contact');
-
-    $contactform.submit(function(){
-        if (validateForm($(this))) {
-            $.ajax({
-                type: "POST",
-                url: GLOBAL_VARS.contact.urlPost,
-                data: $(this).serialize(),
-                success: function(msg)
-                {
-                    $(".status-error,.status-success").hide();
-                    if(msg === 'OK'){
-                        $(".status-success").show();
-                        return;
-                    }
-                    let errorStatus = $(".status-error");
-                    if (msg === 'VALIDATION-FAILED'){
-                        errorStatus.show();
-                        return;
-                    }
-                    errorStatus.html(msg).show();
-                }
-            });
-        }
-        return false;
-    });
-    /* End */
     $(window).resize(function(){
         $('body').css('min-height',$(window).height());
     });
     $('body').css('min-height',$(window).height());
 });
 
-function isEmail(email) {
-    var regex = /^([a-zA-Z0-9_.+-])+\@(([a-zA-Z0-9-])+\.)+([a-zA-Z0-9]{2,4})+$/;
-    return regex.test(email);
-}
-
-function isUrl(url) {
-    var regexp = /(ftp|http|https):\/\/(\w+:{0,1}\w*@)?(\S+)(:[0-9]+)?(\/|\/([\w#!:.?+=&%@!\-\/]))?/
-    return regexp.test(url);
-}

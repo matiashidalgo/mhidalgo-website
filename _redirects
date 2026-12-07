@@ -1,0 +1,8 @@
+# The sitemap lives on the new website.
+/sitemap.xml https://mhidalgo.ar/sitemap.xml 301
+
+# CV files were removed from this archived copy; the current CV is on the new website.
+/docs/CV-mhidalgo.pdf https://mhidalgo.ar/ 301
+/docs/CV-mhidalgo.docx https://mhidalgo.ar/ 301
+/docs/CV-mhidalgo-EN.pdf https://mhidalgo.ar/en/ 301
+/docs/CV-mhidalgo-EN.docx https://mhidalgo.ar/en/ 301

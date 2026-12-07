@@ -1,0 +1,4 @@
+# Archived copy of the old website: keep it out of search results.
+# The live site is https://mhidalgo.ar/ (each page also has a canonical link to it).
+/*
+  X-Robots-Tag: noindex, follow

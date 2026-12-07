@@ -110,8 +110,6 @@
     ul#navigation-menu li:hover a.portfolio span, ul#navigation-menu li a.portfolio.active span { background: white url(../images/nav-icons/portfolio.png) 12px 0 no-repeat;}
     ul#navigation-menu li a.blog span { width: 31px; background: url(../images/nav-icons/blog.png) 10px -59px no-repeat;}
     ul#navigation-menu li:hover a.blog span, ul#navigation-menu li a.blog.active span { background: white url(../images/nav-icons/blog.png) 10px 0 no-repeat;}
-    ul#navigation-menu li a.contacts span { width: 61px; background: url(../images/nav-icons/contact.png) 10px -60px no-repeat;}
-    ul#navigation-menu li:hover a.contacts span, ul#navigation-menu li a.contacts.active span { background: white url(../images/nav-icons/contact.png) 10px 0 no-repeat;}
 
     ul#navigation-menu li:hover a span,
     ul#navigation-menu li a.active span {
@@ -1398,8 +1396,6 @@
     ul#navigation-menu li:hover a.portfolio span, ul#navigation-menu li a.portfolio.active span { background: white url(../images/nav-icons/portfolio.png) 7px -8px no-repeat;}
     ul#navigation-menu li a.blog span { width: 27px; background: url(../images/nav-icons/blog.png) 5px -67px no-repeat;}
     ul#navigation-menu li:hover a.blog span, ul#navigation-menu li a.blog.active span { background: white url(../images/nav-icons/blog.png) 5px -8px no-repeat;}
-    ul#navigation-menu li a.contacts span { width: 52px; background: url(../images/nav-icons/contact.png) 4px -67px no-repeat;}
-    ul#navigation-menu li:hover a.contacts span, ul#navigation-menu li a.contacts.active span { background: white url(../images/nav-icons/contact.png) 4px -7px no-repeat;}
 
     div#container {
         margin-right: 0;
@@ -1707,8 +1703,7 @@
         width: 95px;
     }
 
-    ul#navigation-menu li a.portfolio span,
-    ul#navigation-menu li a.contacts span {
+    ul#navigation-menu li a.portfolio span {
         width: 80px;
     }
 

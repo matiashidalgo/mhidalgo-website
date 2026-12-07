@@ -1,0 +1,109 @@
+/* "This site has moved" notice — see js/new-site-notice.js */
+
+#mh-moved-overlay {
+    position: fixed;
+    top: 0; right: 0; bottom: 0; left: 0;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: rgba(10, 20, 35, 0.72);
+}
+
+#mh-moved-dialog {
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 460px;
+    padding: 32px 28px 28px;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+    font-family: 'Titillium Web', Arial, sans-serif;
+    color: #333;
+    text-align: center;
+}
+
+#mh-moved-dialog h2 {
+    margin: 0 0 12px;
+    font-family: 'Patua One', Georgia, serif;
+    font-size: 26px;
+    line-height: 1.2;
+    color: #1a5d8f;
+}
+
+#mh-moved-dialog p {
+    margin: 0 0 24px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#mh-moved-dialog .mh-moved-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#mh-moved-dialog .mh-moved-go {
+    display: block;
+    padding: 12px 18px;
+    background: #1a5d8f;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#mh-moved-dialog .mh-moved-go:hover,
+#mh-moved-dialog .mh-moved-go:focus {
+    background: #134769;
+}
+
+#mh-moved-dialog .mh-moved-stay {
+    padding: 8px;
+    background: none;
+    border: 0;
+    color: #666;
+    font: inherit;
+    font-size: 14px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#mh-moved-dialog .mh-moved-close {
+    position: absolute;
+    top: 6px;
+    right: 10px;
+    padding: 4px 8px;
+    background: none;
+    border: 0;
+    color: #888;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+#mh-moved-bar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100000;
+    padding: 8px 12px;
+    background: #1a5d8f;
+    color: #fff;
+    font-family: 'Titillium Web', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+#mh-moved-bar a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+body.mh-has-moved-bar {
+    padding-top: 37px;
+}
